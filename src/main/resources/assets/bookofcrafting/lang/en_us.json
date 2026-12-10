@@ -1,0 +1,13 @@
+{
+  "itemGroup.bookofcrafting": "Example Mod Tab",
+  "block.bookofcrafting.example_block": "Example Block",
+  "item.bookofcrafting.example_item": "Example Item",
+
+  "bookofcrafting.configuration.title": "Book of Crafting Configs",
+  "bookofcrafting.configuration.section.bookofcrafting.common.toml": "Book of Crafting Configs",
+  "bookofcrafting.configuration.section.bookofcrafting.common.toml.title": "Book of Crafting Configs",
+  "bookofcrafting.configuration.items": "Item List",
+  "bookofcrafting.configuration.logDirtBlock": "Log Dirt Block",
+  "bookofcrafting.configuration.magicNumberIntroduction": "Magic Number Text",
+  "bookofcrafting.configuration.magicNumber": "Magic Number"
+}
